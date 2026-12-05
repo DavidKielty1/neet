@@ -22,14 +22,14 @@
  * - Use `long` for the running sum to avoid integer overflow.
  */
 
-import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
+
+// [-2,-1,0,0,1,2], target = 0
 
 class KSumJava {
     public List<List<Integer>> kSum(int[] nums, int target, int k) {
-        
     }
+
 
     //
     //
@@ -100,6 +100,7 @@ class KSumJava {
     //         if (i > start && nums[i] == nums[i - 1]) {
     //             continue;
     //         }
+
     //         path.add(nums[i]);
     //         kSum(nums, k - 1, target - nums[i], i + 1, path, result);
     //         path.remove(path.size() - 1);

@@ -8,7 +8,7 @@
  * palindrome. Return all possible palindrome partitioning of `s`.
  *
  * Example 1:
- * Input: s = "aab"
+ * Input: s = "aababaa"
  * Output: [["a","a","b"],["aa","b"]]
  *
  * Example 2:
@@ -31,7 +31,7 @@
 
 import java.util.List;
 
-// 'aab'   path = [['a', 'a', 'b'], ['aa'] ['b']]
+// 'aab'   res = [['a', 'a', 'b'], ['aa'] ['b']]
 
 public class PalindromePartitioning {
     public List<List<String>> partition(String s) {

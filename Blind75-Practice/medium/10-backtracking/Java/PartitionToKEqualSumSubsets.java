@@ -33,6 +33,7 @@
  */
 
 public class PartitionToKEqualSumSubsets {
+    // Trick: if doing reverse/ or sort etc. write in comments what you expect it should look like.
     public boolean canPartitionKSubsets(int[] nums, int k) {
     }
 

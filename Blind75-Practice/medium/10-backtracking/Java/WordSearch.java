@@ -110,7 +110,7 @@ public class WordSearch {
         //     }
         //
         //     char temp = board[row][col];
-        //     board[row][col] = 'visited';
+        //     board[row][col] = '#';
         //     boolean found = dfs(board, word, row + 1, col, index + 1)
         //             || dfs(board, word, row - 1, col, index + 1)
         //             || dfs(board, word, row, col + 1, index + 1)
