@@ -40,9 +40,48 @@
  * - Count fresh oranges so you know when the process is complete.
  */
 
+import java.util.ArrayDeque;
+import java.util.Queue;
+
 public class RottingOranges {
-    public int orangesRotting(int[][] grid) {
-        
+    public int rottingOranges(int[][] grid) {
+        int fresh = 0;
+        Queue<int[]> queue = new ArrayDeque<>();
+        for (int r = 0; r < grid.length; r++) {
+            for (int c = 0; c < grid[0].length; c++) {
+                if (grid[r][c] == 2) {
+                    queue.offer(new int[] {r, c});
+                } else if (grid[r][c] == 1) {
+                    fresh++;
+                }
+            }
+        }
+
+        int time = 0;
+        while (!queue.isEmpty() && fresh > 0) {
+            int size = queue.size();
+            int[][] dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
+            for (int i = 0; i < size; i++) {
+                int curr[] = queue.poll();
+                for (int[] dir : dirs) {
+                    int nr = curr[0] + dir[0];
+                    int nc = curr[1] + dir[1];
+
+                    if (nr < 0 || nr >= grid.length || nc < 0 || nc >= grid[0].length) {
+                        continue;
+                    }
+                    if (grid[nr][nc] != 1) {
+                        continue;
+                    }
+                    grid[nr][nc] = 2;
+                    fresh--;
+                    queue.offer(new int[] {nr, nc});
+                }
+            }
+            time++;
+        }
+
+        return fresh == 0 ? time : -1; 
     }
 
 
@@ -135,8 +174,9 @@ public class RottingOranges {
         
 
     public static void main(String[] args) {
-        assert orangesRotting.orangesRotting(new int[][] {{2, 1, 1}, {1, 1, 0}, {0, 1, 1}}) == 4;
-        assert orangesRotting.orangesRotting(new int[][] {{2, 1, 1}, {0, 1, 1}, {1, 0, 1}}) == -1;
+        RottingOranges solution = new RottingOranges();
+        assert solution.rottingOranges(new int[][] {{2, 1, 1}, {1, 1, 0}, {0, 1, 1}}) == 4;
+        assert solution.rottingOranges(new int[][] {{2, 1, 1}, {0, 1, 1}, {1, 0, 1}}) == -1;
         System.out.println("All test cases passed!");
     }
 }

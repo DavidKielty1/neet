@@ -24,12 +24,9 @@
 
 import java.util.List;
 
-// [-2,-1,0,0,1,2], target = 0
-
 class KSumJava {
     public List<List<Integer>> kSum(int[] nums, int target, int k) {
     }
-
 
     //
     //

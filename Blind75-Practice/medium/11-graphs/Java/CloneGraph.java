@@ -43,6 +43,9 @@
 
 public class CloneGraph {
     public static class Node {
+    }
+
+    public Node cloneGraph(Node node) {
         
     }
             //
