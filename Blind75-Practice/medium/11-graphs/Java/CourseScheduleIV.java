@@ -43,8 +43,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class CourseScheduleIV {
-    public List<Boolean> checkIfPrerequisite(
-    int numCourses, int[][] prerequisites, int[][] queries) {
+    public List<Boolean> checkIfPrerequisite(int numCourses, int[][] prerequisites, int[][] queries) {
         
     }
 

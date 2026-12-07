@@ -17,10 +17,10 @@
  * Example 1:
  * Input:
  * [
- *   [INF,-1,0,INF],
+ *   [INF,-1, 0,  INF],
  *   [INF,INF,INF,-1],
- *   [INF,-1,INF,-1],
- *   [0,-1,INF,INF]
+ *   [INF,-1, INF,-1],
+ *   [0,  -1, INF,INF]
  * ]
  * Output:
  * [
@@ -47,7 +47,6 @@
 
 public class WallsAndGates {
     public void wallsAndGates(int[][] rooms) {
-        
     }
 
     //
