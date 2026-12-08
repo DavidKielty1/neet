@@ -44,8 +44,9 @@ import java.util.Arrays;
 import java.util.List;
 
 public class CourseScheduleIVBFS {
-    public List<Boolean> checkIfPrerequisite(
-            int numCourses, int[][] prerequisites, int[][] queries) {
+    public List<Boolean> checkIfPrerequisite(int numCourses, int[][] prerequisites, int[][] queries) {
+    }
+
     //
     //
     //
@@ -132,7 +133,6 @@ public class CourseScheduleIVBFS {
     //     answer.add(prereqs.get(query[1]).contains(query[0]));
     // }
     // return answer;
-    }
 
     public static void main(String[] args) {
         CourseScheduleIVBFS solution = new CourseScheduleIVBFS();

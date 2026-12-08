@@ -44,7 +44,6 @@ import java.util.List;
 
 public class CourseScheduleIV {
     public List<Boolean> checkIfPrerequisite(int numCourses, int[][] prerequisites, int[][] queries) {
-        
     }
 
     //
@@ -95,12 +94,13 @@ public class CourseScheduleIV {
     //
     //
     //
-    // Map<Integer, List<Integer>> adj = new HashMap<>();
+    // List<List<Integer>> adjGraph = new HashMap<>();
     // for (int i = 0; i < numCourses; i++) {
-    //     adj.put(i, new ArrayList<>());
+    //     adjGraph.put(i, new ArrayList<>());
     // }
+
     // for (int[] edge : prerequisites) {
-    //     adj.get(edge[1]).add(edge[0]);
+    //     adjGraph.get(edge[1].add(edge[1]));
     // }
     //
     // Map<Integer, Set<Integer>> prereqMap = new HashMap<>();
@@ -114,10 +114,8 @@ public class CourseScheduleIV {
     // }
     // return answer;
     //
-    // private Set<Integer> dfs(
-    //         int course,
-    //         Map<Integer, List<Integer>> adj,
-    //         Map<Integer, Set<Integer>> prereqMap) {
+    // private Set<Integer> dfs(int course, Map<Integer, List<Integer>> adj, Map<Integer, 
+    // Set<Integer>> prereqMap) {
     //     if (prereqMap.containsKey(course)) {
     //         return prereqMap.get(course);
     //     }

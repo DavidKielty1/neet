@@ -59,10 +59,11 @@ public class MinimumHeightTrees {
         int remaining = n;
         while (remaining > 2) {
             remaining -= leaves.size();
-            List<Integer> nextLeaves = new ArrayList();
 
+            List<Integer> nextLeaves = new ArrayList();
             for (int leaf : leaves) {
-                int neighbour = graph.get(leaf).iterator().next();
+                List<Integer> neighbours = graph.get(leaf);
+                int neighbour = neighbours.get(0);
                 graph.get(neighbour).remove(leaf);
                 if (graph.get(neighbour.size() == 1)) {
                     nextLeaves.add(neighbour);
