@@ -34,14 +34,18 @@
  * - Repeatedly trim leaves layer by layer until at most two nodes remain.
  */
 
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Queue;
+import java.util.Set;
 
 public class MinimumHeightTrees {
     public List<Integer> findMinHeightTrees(int n, int[][] edges) {
-        List<List<Integer>> graph = new ArrayList<>();
+        List<Set<Integer>> graph = new ArrayList<>();
         for (int i = 0; i < n; i ++) {
-            graph.add(new ArrayList<>());
+            graph.add(new HashSet<>());
         }
 
         for (int[] edge : edges) {
@@ -49,30 +53,28 @@ public class MinimumHeightTrees {
             graph.get(edge[1]).add(edge[0]);
         }
 
-        List<Integer> leaves = new ArrayList<>();
+        if (n == 1) return List.of(0);
+        Queue<Integer> queue = new ArrayDeque<>();
         for (int node = 0; node < n; node++) {
             if (graph.get(node).size() == 1) {
-                leaves.add(node);
+                queue.offer(node);
             }
         }
 
         int remaining = n;
         while (remaining > 2) {
-            remaining -= leaves.size();
-
-            List<Integer> nextLeaves = new ArrayList();
-            for (int leaf : leaves) {
-                List<Integer> neighbours = graph.get(leaf);
-                int neighbour = neighbours.get(0);
+            int size = queue.size();
+            remaining -= size;
+            for (int i = 0; i < size; i++) {
+                int leaf = queue.poll();
+                int neighbour = graph.get(leaf).iterator().next();
                 graph.get(neighbour).remove(leaf);
-                if (graph.get(neighbour.size() == 1)) {
-                    nextLeaves.add(neighbour);
+                if (graph.get(neighbour).size() == 1) {
+                    queue.offer(neighbour);
                 }
             }
-            leaves = nextLeaves;
         }
-
-        return leaves;
+        return new ArrayList<>(queue);
     }
         
     //
