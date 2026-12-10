@@ -41,13 +41,58 @@
  * - A path product from source to target gives the query result.
  */
 
+import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
 public class EvaluateDivision {
     public double[] calcEquation(
     List<List<String>> equations, double[] values, List<List<String>> queries) {
-        
+        Map<String, Map<String, Double>> graph = new HashMap<>();
+        for (int i = 0; i < equations.size(); i++) {
+            String a = equations.get(i).get(0);
+            String b = equations.get(i).get(1);
+            graph.computeIfAbsent(a, key -> new HashMap<>()).put(b, values[i]);
+            graph.computeIfAbsent(b, key -> new HashMap<>()).put(a, 1.0 / values[i]);
+        }
+
+        double[] answers = new double[queries.size()];
+        for (int i = 0; i < queries.size(); i++) {
+            String src = queries.get(i).get(0);
+            String dst = queries.get(i).get(1);
+            if (!graph.containsKey(src) || graph.containsKey(dst)) {
+                answers[i] = -1.0;
+                continue;
+            }
+            if (src.equals(dst)) {
+                answers[i] = 1.0;
+                continue;
+            }
+            answers[i] = dfs(graph, new HashSet<>(), src, dst, 1.0);
+        }
+        return answers;
     }
+
+    private Double dfs(Map<String, Map<String, Double>> graph, Set<String> seen, String src, String dst, Double accumulator) {
+        if (src.equals(dst)) {
+            return 1.0;
+        }
+        seen.add(src);
+        
+        for (Map.Entry<String, Double> e : graph.get(src).entrySet()) {
+            if (!seen.add(e.getKey())) {
+                continue;
+            }
+            Double ans = dfs(graph, seen, e.getKey(), dst, accumulator = e.getValue());
+            if (ans != -1.0) {
+                return ans;
+            }
+        }
+        return -1.0;
+    }
+    
 
     //
     //

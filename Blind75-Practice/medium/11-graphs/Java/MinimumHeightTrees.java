@@ -34,47 +34,10 @@
  * - Repeatedly trim leaves layer by layer until at most two nodes remain.
  */
 
-import java.util.ArrayDeque;
-import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.List;
-import java.util.Queue;
-import java.util.Set;
 
 public class MinimumHeightTrees {
     public List<Integer> findMinHeightTrees(int n, int[][] edges) {
-        List<Set<Integer>> graph = new ArrayList<>();
-        for (int i = 0; i < n; i ++) {
-            graph.add(new HashSet<>());
-        }
-
-        for (int[] edge : edges) {
-            graph.get(edge[0]).add(edge[1]);
-            graph.get(edge[1]).add(edge[0]);
-        }
-
-        if (n == 1) return List.of(0);
-        Queue<Integer> queue = new ArrayDeque<>();
-        for (int node = 0; node < n; node++) {
-            if (graph.get(node).size() == 1) {
-                queue.offer(node);
-            }
-        }
-
-        int remaining = n;
-        while (remaining > 2) {
-            int size = queue.size();
-            remaining -= size;
-            for (int i = 0; i < size; i++) {
-                int leaf = queue.poll();
-                int neighbour = graph.get(leaf).iterator().next();
-                graph.get(neighbour).remove(leaf);
-                if (graph.get(neighbour).size() == 1) {
-                    queue.offer(neighbour);
-                }
-            }
-        }
-        return new ArrayList<>(queue);
     }
         
     //
@@ -126,42 +89,45 @@ public class MinimumHeightTrees {
     //
     //
     //
-    // if (n == 1) {
-    //     return Collections.singletonList(0);
-    // }
-    //
-    // List<Set<Integer>> graph = new ArrayList<>();
-    // for (int i = 0; i < n; i++) {
-    //     graph.add(new HashSet<>());
-    // }
-    // for (int[] edge : edges) {
-    //     graph.get(edge[0]).add(edge[1]);
-    //     graph.get(edge[1]).add(edge[0]);
-    // }
-    //
-    // List<Integer> leaves = new ArrayList<>();
-    // for (int node = 0; node < n; node++) {
-    //     if (graph.get(node).size() == 1) {
-    //         leaves.add(node);
-    //     }
-    // }
-    //
-    // int remaining = n;
-    // while (remaining > 2) {
-    //     remaining -= leaves.size();
-    //     List<Integer> nextLeaves = new ArrayList<>();
 
-    //     for (int leaf : leaves) {
-    //         int neighbor = graph.get(leaf).iterator().next();
-    //         graph.get(neighbor).remove(leaf);
-    //         if (graph.get(neighbor).size() == 1) {
-    //             nextLeaves.add(neighbor);
+    //
+    // public List<Integer> findMinHeightTrees(int n, int[][] edges) {
+    //     if (n == 1) {
+    //         return List.of(0);
+    //     }
+
+    //     List<Set<Integer>> graph = new ArrayList<>();
+    //     for (int i = 0; i < n; i ++) {
+    //         graph.add(new HashSet<>());
+    //     }
+
+    //     for (int[] edge : edges) {
+    //         graph.get(edge[0]).add(edge[1]);
+    //         graph.get(edge[1]).add(edge[0]);
+    //     }
+
+    //     Queue<Integer> queue = new ArrayDeque<>();
+    //     for (int node = 0; node < n; node++) {
+    //         if (graph.get(node).size() == 1) {
+    //             queue.offer(node);
     //         }
     //     }
-    //     leaves = nextLeaves;
+
+    //     int remaining = n;
+    //     while (remaining > 2) {
+    //         int size = queue.size();
+    //         remaining -= size;
+    //         for (int i = 0; i < size; i++) {
+    //             int leaf = queue.poll();
+    //             int neighbour = graph.get(leaf).iterator().next();
+    //             graph.get(neighbour).remove(leaf);
+    //             if (graph.get(neighbour).size() == 1) {
+    //                 queue.offer(neighbour);
+    //             }
+    //         }
+    //     }
+    //     return new ArrayList<>(queue);
     // }
-    //
-    // return leaves;
     
 
     public static void main(String[] args) {
