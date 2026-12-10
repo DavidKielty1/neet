@@ -33,8 +33,11 @@
  * - 0 <= wi <= 100
  */
 
+import java.util.List;
+
 public class NetworkDelayTime {
     public int networkDelayTime(int[][] times, int n, int k) {
+        List<int[]>[] graph = new List<int[]>[]
         
     }
 
