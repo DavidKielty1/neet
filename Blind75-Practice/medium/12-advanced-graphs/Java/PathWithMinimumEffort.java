@@ -16,7 +16,7 @@
  * bottom-right cell.
  *
  * Example 1:
- * Input: heights = 
+ * Input: heights = [[1,2,3],[3,8,4],[5,3,5]]
  * Output: 2
  * Explanation: The path [1,3,5,3,5] has maximum absolute difference 2.
  *
@@ -37,7 +37,6 @@
 
 public class PathWithMinimumEffort {
     public int minimumEffortPath(int[][] heights) {
-        
     }
         
 
