@@ -33,12 +33,50 @@
  * - 0 <= wi <= 100
  */
 
+import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
+import java.util.PriorityQueue;
 
 public class NetworkDelayTime {
     public int networkDelayTime(int[][] times, int n, int k) {
-        List<int[]>[] graph = new List<int[]>[]
+        List<int[]>[] graph = new ArrayList[n + 1];
+        for (int i = 1; i <= n; i++) {
+            graph[i] = new ArrayList<>();
+        }
+        for (int[] time : times) {
+            graph[time[0]].add(new int[] {time[1], time[2]});
+        }
+
+        int[] best = new int[n + 1];
+        Arrays.fill(best, Integer.MAX_VALUE);
+        best[k] = 0;
+
+        PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
+        heap.offer(new int[] {k, 0});
         
+        
+        while (!heap.isEmpty()) {
+            int[] curr = heap.poll();
+            int node = curr[0];
+            int time = curr[1];
+            if (time > best[node]) continue;
+
+            for (int[] next : graph[node]) {
+                int nextTime = time + next[1];
+                if (nextTime < best[next[0]]) {
+                    best[next[0]] = nextTime;
+                    heap.offer(new int[] {next[0], time + next[1]});
+                }
+            }
+        }
+
+        int maxTime = 0;
+        for (int i = 1; i < best.length; i++) {
+            if (best[i] == Integer.MAX_VALUE) return -1;
+            maxTime = Math.max(maxTime, best[i]);
+        }
+        return maxTime;
     }
 
     //
@@ -92,38 +130,45 @@ public class NetworkDelayTime {
     //
     //
 
-    // List<int[]>[] graph = new ArrayList[n + 1];
-    // for (int i = 1; i <= n; i++) {
-    //     graph[i] = new ArrayList<>();
-    // }
-    // for (int[] time : times) {
-    //     graph[time[0]].add(new int[] {time[1], time[2]});
-    // }
-
-    // PriorityQueue<int[]> minHeap = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
-    // minHeap.offer(new int[] {k, 0});
-
-    // boolean[] visited = new boolean[n + 1];
-    // int maxTime = 0;
-    // int seen = 0;
-
-    // while (!minHeap.isEmpty()) {
-    //     int[] current = minHeap.poll();
-    //     int node = current[0];
-    //     int time = current[1];
-    //     if (visited[node]) {
-    //         continue;
+    // public int networkDelayTime(int[][] times, int n, int k) {
+    //     List<int[]>[] graph = new ArrayList[n + 1];
+    //     for (int i = 1; i <= n; i++) {
+    //         graph[i] = new ArrayList<>();
     //     }
-    //     visited[node] = true;
-    //     seen++;
-    //     maxTime = time;
-    //     for (int[] edge : graph[node]) {
-    //         if (!visited[edge[0]]) {
-    //             minHeap.offer(new int[] {edge[0], time + edge[1]});
+    //     for (int[] time : times) {
+    //         graph[time[0]].add(new int[] {time[1], time[2]});
+    //     }
+
+    //     int[] best = new int[n + 1];
+    //     Arrays.fill(best, Integer.MAX_VALUE);
+    //     best[k] = 0;
+
+    //     PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
+    //     heap.offer(new int[] {k, 0});
+        
+        
+    //     while (!heap.isEmpty()) {
+    //         int[] curr = heap.poll();
+    //         int node = curr[0];
+    //         int time = curr[1];
+    //         if (time > best[node]) continue;
+
+    //         for (int[] next : graph[node]) {
+    //             int nextTime = time + next[1];
+    //             if (nextTime < best[next[0]]) {
+    //                 best[next[0]] = nextTime;
+    //                 heap.offer(new int[] {next[0], time + next[1]});
+    //             }
     //         }
     //     }
+
+    //     int maxTime = 0;
+    //     for (int i = 1; i < best.length; i++) {
+    //         if (best[i] == Integer.MAX_VALUE) return -1;
+    //         maxTime = Math.max(maxTime, best[i]);
+    //     }
+    //     return maxTime;
     // }
-    // return seen == n ? maxTime : -1;
     
 
     public static void main(String[] args) {

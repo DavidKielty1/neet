@@ -31,6 +31,10 @@
  * - 1 <= heights[i][j] <= 10^6
  */
 
+// [1,2,3]
+// [3,8,4]
+// [5,3,5]
+
 public class PathWithMinimumEffort {
     public int minimumEffortPath(int[][] heights) {
         
@@ -38,7 +42,6 @@ public class PathWithMinimumEffort {
         
 
 
-    //
     //
     //
     //
@@ -97,29 +100,28 @@ public class PathWithMinimumEffort {
     // minHeap.offer(new int[] {0, 0, 0});
     
     // while (!minHeap.isEmpty()) {
-    //     int[] current = minHeap.poll();
-    //     int currentEffort = current[0];
-    //     int row = current[1];
-    //     int col = current[2];
+    //     int[] curr = minHeap.poll();
+    //     int currEffort = curr[0];
+    //     int r = curr[1];
+    //     int c = curr[2];
 
-    //     if (row == rows - 1 && col == cols - 1) {
-    //         return currentEffort;
+    //     if (r == rows - 1 && c == cols - 1) {
+    //         return currEffort;
     //     }
-    //     if (currentEffort > effort[row][col]) {
+    //     if (currEffort > effort[r][c]) {
     //         continue;
     //     }
 
     //     for (int[] dir : directions) {
-    //         int nextRow = row + dir[0];
-    //         int nextCol = col + dir[1];
-    //         if (nextRow < 0 || nextRow == rows || nextCol < 0 || nextCol == cols) {
+    //         int nr = r + dir[0];
+    //         int nc = c + dir[1];
+    //         if (nr < 0 || nr == rows || nc < 0 || nc == cols) {
     //             continue;
     //         }
-    //         int nextEffort = Math.max(currentEffort,
-    //                 Math.abs(heights[row][col] - heights[nextRow][nextCol]));
-    //         if (nextEffort < effort[nextRow][nextCol]) {
-    //             effort[nextRow][nextCol] = nextEffort;
-    //             minHeap.offer(new int[] {nextEffort, nextRow, nextCol});
+    //         int nextEffort = Math.max(currEffort, Math.abs(heights[r][c] - heights[nr][nc]));
+    //         if (nextEffort < effort[nr][nc]) {
+    //             effort[nr][nc] = nextEffort;
+    //             minHeap.offer(new int[] {nextEffort, nr, nc});
     //         }
     //     }
     // }
