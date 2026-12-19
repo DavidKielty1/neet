@@ -36,8 +36,6 @@
  * - Time: O(n log n). Space: O(1) extra besides the sort.
  */
 
-import java.util.Arrays;
-
 public class NonOverlappingIntervals {
     public int eraseOverlapIntervals(int[][] intervals) {
     }

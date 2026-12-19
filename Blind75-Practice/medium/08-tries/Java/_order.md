@@ -1,10 +1,10 @@
 # Medium tries — suggested study order
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - Trie core
   ImplementTriePrefixTree (B75)
   DesignAddAndSearchWordsDataStructure (B75)
 
 - Trie + DP
-  ExtraCharactersInAString
+  ExtraCharactersInAString (N250)

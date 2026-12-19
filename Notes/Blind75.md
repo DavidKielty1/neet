@@ -248,6 +248,7 @@ Practice skeletons for many of these live under `Blind75-Practice/` and `Blind75
 | `NeetCode250-Medium-Breakdown.md` | Medium practice by pattern folder |
 | `NeetCode250-Hard-Breakdown.md`   | Hard practice by pattern folder   |
 | `NeetCode250-All-Breakdown.md`    | Combined NeetCode 250 view        |
+| `Blind-N150-N250-Difficulty-Breakdown.md` | Blind 75 / 150 / 250 difficulty mix and what each layer added |
 
 ---
 

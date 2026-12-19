@@ -1,20 +1,20 @@
 # Medium arrays & hashing — suggested study order
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - Hash maps & counting
-  ValidSudoku
+  ValidSudoku (N150)
   GroupAnagrams (B75)
-  MajorityElementII
+  MajorityElementII (N250)
   TopKFrequentElements (B75)
 
 - Array tricks
-  SortColors
+  SortColors (N250)
   ProductOfArrayExceptSelf (B75)
-  SubarraySumEqualsK
+  SubarraySumEqualsK (N250)
 
 - Harder hashing / structure
   LongestConsecutiveSequence (B75)
-  RangeSumQuery2DImmutable
+  RangeSumQuery2DImmutable (N250)
   EncodeAndDecodeStrings (B75)
-  SortAnArray
+  SortAnArray (N250)

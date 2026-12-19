@@ -1,20 +1,20 @@
 # Medium linked list — suggested study order
 
-Prerequisites: complete `easy/06-linked-list-l/Java/_order.md` first (reverse, merge, cycle).
+Prerequisites: complete `easy/06-linked-list/Java/_order.md` first (reverse, merge, cycle).
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - Pointer manipulation
   RemoveNthNodeFromEndOfList (B75)
-  DeleteNodeInLinkedList
-  ReverseLinkedListII
+  DeleteNodeInLinkedList (+)
+  ReverseLinkedListII (N250)
 
 - Multi-list / reorder
-  AddTwoNumbers (B75)
+  AddTwoNumbers (N150)
   ReorderList (B75)
-  CopyListWithRandomPointer
+  CopyListWithRandomPointer (N150)
 
 - Design & tricks
-  DesignCircularQueue
-  FindTheDuplicateNumber
-  LRUCache
+  DesignCircularQueue (N250)
+  FindTheDuplicateNumber (N150)
+  LRUCache (N150)

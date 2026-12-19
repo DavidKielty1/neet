@@ -38,13 +38,12 @@
  * - Time: O(n). Space: O(n) for the output.
  */
 
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 
 public class InsertInterval {
     public int[][] insert(int[][] intervals, int[] newInterval) {
-    }
+        
+    } 
     //
     //
     //

@@ -8,7 +8,7 @@
  * return the minimum number of conference rooms required.
  *
  * Example 1:
- * Input: intervals = [[0,30],[5,10],[15,20]]
+ * Input: intervals = [[0,30],[5,10],[15,20],[40,45]]
  * Output: 2
  *
  * Example 2:
@@ -29,12 +29,10 @@
  * - Time: O(n log n). Space: O(n).
  */
 
-import java.util.Arrays;
-import java.util.PriorityQueue;
-
 public class MeetingRoomsII {
     public int minMeetingRooms(int[][] intervals) {
     }
+
     //
     //
     //

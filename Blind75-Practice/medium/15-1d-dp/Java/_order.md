@@ -1,26 +1,26 @@
 # Medium 1-D dynamic programming — suggested study order
 
-Prerequisites: complete `easy/15-1d-dp/Java/_order.md` first (climbing stairs).
+Prerequisites: complete `easy/15-1d-dp/arrays/Java/_order.md` first (climbing stairs).
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - Classic 1-D DP
   HouseRobber (B75)
   UniquePaths (B75)
-  UniquePathsII
-  MinimumPathSum
+  UniquePathsII (N250)
+  MinimumPathSum (N250)
 
 - Counting & paths
-  TargetSum
-  CoinChangeII
+  TargetSum (N150)
+  CoinChangeII (N150)
 
 - State machines & games
-  BestTimeToBuyAndSellStockWithCooldown
-  LastStoneWeightII
-  StoneGame
-  StoneGameII
+  BestTimeToBuyAndSellStockWithCooldown (N150)
+  LastStoneWeightII (N250)
+  StoneGame (N250)
+  StoneGameII (N250)
 
 - String DP
   LongestCommonSubsequence (B75)
-  InterleavingString
-  EditDistance
+  InterleavingString (N150)
+  EditDistance (N150)

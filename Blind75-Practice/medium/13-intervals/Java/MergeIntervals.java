@@ -34,18 +34,6 @@ import java.util.Arrays;
 
 public class MergeIntervals {
     public int[][] merge(int[][] intervals) {
-        Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0]));    
-        List<int[]> merged = new ArrayList<>();
-        int[] current = intervals[0];
-        merged.add(current);
-
-        for (int i = 0; i < intervals.length; i++) {
-            if (intervals[i][0] <= current[1]) {
-                if ()
-                merged.get(listIdx).get(1) = intervals[i][1];
-            }
-            merged.get(listIdx) = new int[] {intervals[i][0], intervals[i][1]};
-        }
     }
     //
     //

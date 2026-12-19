@@ -1,30 +1,30 @@
 # Medium graphs — suggested study order
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - DFS / BFS on grids
   NumberOfIslands (B75)
-  MaxAreaOfIsland
+  MaxAreaOfIsland (N150)
   CloneGraph (B75)
 
 - Topological Sort
   CourseSchedule (B75)
-  CourseScheduleII
+  CourseScheduleII (N150)
 
 - Union-find & components
   GraphValidTree (B75)
   NumberOfConnectedComponentsInAnUndirectedGraph (B75)
-  RedundantConnection
+  RedundantConnection (N150)
 
 - BFS variants
-  RottingOranges
-  OpenTheLock
-  WallsAndGates
-  SurroundedRegions
+  RottingOranges (N150)
+  OpenTheLock (N250)
+  WallsAndGates (N150)
+  SurroundedRegions (N150)
   PacificAtlanticWaterFlow (B75)
 
 - Harder graph reasoning
-  CourseScheduleIV
-  MinimumHeightTrees
-  EvaluateDivision
-  AccountsMerge
+  CourseScheduleIV (N250)
+  MinimumHeightTrees (N250)
+  EvaluateDivision (N250)
+  AccountsMerge (N250)

@@ -1,8 +1,8 @@
 # Medium intervals — suggested study order
 
-Prerequisites: complete `easy/13-intervals-l/Java/_order.md` first (meeting rooms).
+Prerequisites: complete `easy/13-intervals/Java/_order.md` first (meeting rooms).
 
-Blind75 problems are marked **(B75)**.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250.
 
 - Core interval patterns
   MergeIntervals (B75)

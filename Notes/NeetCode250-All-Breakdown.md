@@ -108,8 +108,10 @@ Work **easy → medium → hard** within each pattern when possible.
 | List             | Problems                            | Doc                                     |
 | ---------------- | ----------------------------------- | --------------------------------------- |
 | **Blind 75**     | 75 (core interview set)             | [Blind75.md](Blind75.md)                |
-| **NeetCode 150** | 150 (Blind 75 + 75 more)            | —                                       |
-| **NeetCode 250** | 250 (150 + 100 more easies/mediums) | This file + easy/medium/hard breakdowns |
+| **NeetCode 150** | 150 (Blind 75 + 75 more)            | [Blind-N150-N250-Difficulty-Breakdown.md](Blind-N150-N250-Difficulty-Breakdown.md) |
+| **NeetCode 250** | 250 (150 + 100 more) | This file + easy/medium/hard breakdowns |
+
+Difficulty mix of each list, and of the problems added at each step: [Blind-N150-N250-Difficulty-Breakdown.md](Blind-N150-N250-Difficulty-Breakdown.md).
 
 ---
 

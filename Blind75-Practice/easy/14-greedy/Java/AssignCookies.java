@@ -12,7 +12,7 @@
  * content children.
  *
  * Example 1:
- * Input: g = [1,2,3], s = [1,1]
+ * Input: g = [1,2,3], s = [1,1,2]
  * Output: 1
  *
  * Example 2:
@@ -27,7 +27,6 @@
 
 public class AssignCookies {
     public int findContentChildren(int[] g, int[] s) {
-        
     }
 
         //

@@ -2,17 +2,17 @@
 
 Prerequisites: complete `easy/02-two-pointers/Java/_order.md` first (valid palindrome, etc.).
 
-Blind75 problems are marked **(B75)**. `3Sum` and `ThreeSum` are the same problem (LC 15) — do one, skip the duplicate.
+Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added in NeetCode 250 · **(+)** outside NeetCode 250. `3Sum` and `ThreeSum` are the same problem (LC 15) — do one, skip the duplicate.
 
 - Classic two-pointer scans
-  TwoSumIIInputArrayIsSorted
+  TwoSumIIInputArrayIsSorted (N150)
   ContainerWithMostWater (B75)
   3Sum (B75)
 
 - Sorting / greedy pairing
-  BoatsToSavePeople
-  RotateArray
+  BoatsToSavePeople (N250)
+  RotateArray (N250)
 
 - Extensions
-  LongestRepeatCharReplace
-  4Sum
+  LongestRepeatCharReplace (B75)
+  4Sum (N250)
