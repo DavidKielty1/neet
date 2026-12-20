@@ -21,7 +21,6 @@
  * - 1 <= s.length <= 500
  * - s consists of lowercase English letters.
  */
-import java.util.ArrayList;
 import java.util.List;
 
 public class PartitionLabels {

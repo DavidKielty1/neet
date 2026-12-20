@@ -6,8 +6,3 @@ Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added
   ReverseLinkedList (B75)
   MergeTwoSortedLists (B75)
   LinkedListCycle (B75)
-
-- Extra list practice
-  MiddleOfLinkedList (+)
-  RemoveLinkedListElements (+)
-  PalindromeLinkedList (+)

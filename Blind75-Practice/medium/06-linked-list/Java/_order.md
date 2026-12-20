@@ -6,7 +6,6 @@ Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added
 
 - Pointer manipulation
   RemoveNthNodeFromEndOfList (B75)
-  DeleteNodeInLinkedList (+)
   ReverseLinkedListII (N250)
 
 - Multi-list / reorder
