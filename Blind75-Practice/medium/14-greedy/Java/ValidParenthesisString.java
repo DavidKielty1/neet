@@ -30,7 +30,6 @@
  */
 public class ValidParenthesisString {
     public boolean checkValidString(String s) {
-        
     }
     //
     //
@@ -83,25 +82,28 @@ public class ValidParenthesisString {
     //
     //
 
-    // int minOpen = 0;
-    // int maxOpen = 0;
-    // for (char c : s.toCharArray()) {
-    //     if (c == '(') {
-    //         minOpen++;
-    //         maxOpen++;
-    //     } else if (c == ')') {
-    //         minOpen--;
-    //         maxOpen--;
-    //     } else {
-    //         minOpen--;
-    //         maxOpen++;
+    // public boolean checkValidString(String s) {
+    //     int openersStillNeedingClosers = 0;
+    //     int closersWeCanAbsorb = 0;
+    //     for (int i = 0; i < s.length(); i++) {
+    //         char c = s.charAt(i);
+    //         if (c == '(') {
+    //             openersStillNeedingClosers++;
+    //             closersWeCanAbsorb++;
+    //         } else if (c == ')') {
+    //             openersStillNeedingClosers--;
+    //             closersWeCanAbsorb--;
+    //         } else {
+    //             openersStillNeedingClosers--;
+    //             closersWeCanAbsorb++;
+    //         }
+    //         if (closersWeCanAbsorb < 0) {
+    //             return false;
+    //         }
+    //         openersStillNeedingClosers = Math.max(openersStillNeedingClosers, 0);
     //     }
-    //     if (maxOpen < 0) {
-    //         return false;
-    //     }
-    //     minOpen = Math.max(minOpen, 0);
+    //     return openersStillNeedingClosers == 0;
     // }
-    // return minOpen == 0;
     
 
     public static void main(String[] args) {

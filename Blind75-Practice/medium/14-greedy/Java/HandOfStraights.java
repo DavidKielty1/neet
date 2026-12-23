@@ -26,8 +26,6 @@
  * - 0 <= hand[i] <= 10^9
  * - 1 <= groupSize <= hand.length
  */
-import java.util.Map;
-import java.util.TreeMap;
 
 public class HandOfStraights {
     public boolean isNStraightHand(int[] hand, int groupSize) {
