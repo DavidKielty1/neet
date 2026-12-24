@@ -27,8 +27,6 @@
  * - 1 <= senate.length <= 10^4
  * - senate[i] is either 'R' or 'D'
  */
-import java.util.ArrayDeque;
-import java.util.Queue;
 
 public class Dota2Senate {
     public String predictPartyVictory(String senate) {
