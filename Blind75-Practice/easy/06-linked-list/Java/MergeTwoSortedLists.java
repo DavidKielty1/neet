@@ -28,6 +28,8 @@
  */
 public class MergeTwoSortedLists {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
+        
+    }
         //
 
         //
@@ -104,7 +106,6 @@ public class MergeTwoSortedLists {
         // }
         // current.next = (list1 != null) ? list1 : list2;
         // return dummy.next;
-        throw new UnsupportedOperationException("Implement mergeTwoLists");
     }
     public static void main(String[] args) {
         System.out.println("Implement tests.");

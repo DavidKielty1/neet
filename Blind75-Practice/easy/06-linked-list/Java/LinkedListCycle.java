@@ -28,11 +28,11 @@
  * - -10^5 <= Node.val <= 10^5
  * - pos is -1 or a valid index in the linked-list
  */
-import java.util.HashSet;
-import java.util.Set;
 
 public class LinkedListCycle {
     public boolean hasCycle(ListNode head) {
+
+    }
         //
 
         //
@@ -95,6 +95,8 @@ public class LinkedListCycle {
 
         // Floyd tortoise and hare.
 
+        // if (head == null) return false;
+
         // ListNode slow = head;
         // ListNode fast = head;
         // while (fast != null && fast.next != null) {
@@ -105,7 +107,6 @@ public class LinkedListCycle {
         //     }
         // }
         // return false;
-        throw new UnsupportedOperationException("Implement hasCycle");
     }
     public static void main(String[] args) {
         System.out.println("Implement tests.");

@@ -25,6 +25,8 @@
  */
 public class ReverseLinkedList {
     public ListNode reverseList(ListNode head) {
+        
+    }
         //
 
         //
@@ -96,7 +98,6 @@ public class ReverseLinkedList {
         //     current = nextNode;
         // }
         // return prev;
-        throw new UnsupportedOperationException("Implement reverseList");
     }
     public static void main(String[] args) {
         System.out.println("Build ListNodes for tests.");

@@ -5,12 +5,17 @@
  *
  * Problem:
  * A triplet is an array of three integers. You are given a 2D integer array
- * triplets, where triplets[i] = [ai, bi, ci], and an integer array target =
- * [x, y, z].
+ * triplets, where triplets[i] = [ai, bi, ci] describes the ith triplet. You are
+ * also given an integer array target = [x, y, z] that describes the triplet you
+ * want to obtain.
  *
- * You may choose two different triplets and update one of them to be the
- * element-wise maximum of both. Return true if it is possible to obtain target
- * as one of the triplets, or false otherwise.
+ * To obtain target, you may apply the following operation on triplets any
+ * number of times (possibly zero):
+ * - Choose two indices i and j (i != j) and update triplets[j] to become
+ *   [max(ai, aj), max(bi, bj), max(ci, cj)].
+ *
+ * Return true if it is possible to obtain the target triplet [x, y, z] as an
+ * element of triplets, or false otherwise.
  *
  * Example 1:
  * Input: triplets = [[2,5,3],[1,8,4],[1,7,5]], target = [2,7,5]
@@ -81,19 +86,15 @@ public class MergeTripletsToFormTargetTriplet {
     //
     //
 
-    // boolean foundA = false;
-    // boolean foundB = false;
-    // boolean foundC = false;
+    // int[] merged = new int[3];
     // for (int[] triplet : triplets) {
-    //     if (triplet[0] > target[0] || triplet[1] > target[1] || triplet[2] > target[2]) {
-    //         continue;
+    //     if (triplet[0] <= target[0] && triplet[1] <= target[1] && triplet[2] <= target[2]) {
+    //         merged[0] = Math.max(merged[0], triplet[0]);
+    //         merged[1] = Math.max(merged[1], triplet[1]);
+    //         merged[2] = Math.max(merged[2], triplet[2]);
     //     }
-    //     foundA |= triplet[0] == target[0];
-    //     foundB |= triplet[1] == target[1];
-    //     foundC |= triplet[2] == target[2];
     // }
-    // return foundA && foundB && foundC;
-    
+    // return merged[0] == target[0] && merged[1] == target[1] && merged[2] == target[2];
 
     public static void main(String[] args) {
         System.out.println("Practice stub ready. Implement mergeTriplets and add checks.");
