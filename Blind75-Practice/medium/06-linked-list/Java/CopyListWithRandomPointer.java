@@ -14,6 +14,11 @@
  *
  * Return the head of the copied linked list.
  *
+ * The linked list is shown as a list of n nodes. Each node is written as
+ * [val, random_index], where val is Node.val and random_index is the index
+ * of the node that random points to, from 0 to n - 1, or null if random
+ * points to nothing. The code itself receives only the head of the list.
+ *
  * Example 1:
  * Input: head = [[7,null],[13,0],[11,4],[10,2],[1,0]]
  * Output: [[7,null],[13,0],[11,4],[10,2],[1,0]]
@@ -37,11 +42,9 @@
  * - Time: O(n). Space: O(n).
  */
 
-import java.util.HashMap;
-import java.util.Map;
-
 public class CopyListWithRandomPointer {
     public Node copyRandomList(Node head) {
+        
     }
     //
     //

@@ -34,7 +34,9 @@
 
 public class ReorderList {
     public void reorderList(ListNode head) {
+        
     }
+    
     //
     //
     //
@@ -97,10 +99,10 @@ public class ReorderList {
     //     fast = fast.next.next;
     // }
     //
+    // ListNode first = head;
     // ListNode second = reverse(slow.next);
     // slow.next = null;
     //
-    // ListNode first = head;
     // while (second != null) {
     //     ListNode nextFirst = first.next;
     //     ListNode nextSecond = second.next;

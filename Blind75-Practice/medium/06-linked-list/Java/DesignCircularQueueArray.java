@@ -42,8 +42,8 @@
  * - Time: O(1) per operation. Space: O(k).
  */
 
-public class DesignCircularQueue {
-    public DesignCircularQueue(int k) {
+public class DesignCircularQueueArray {
+    public DesignCircularQueueArray(int k) {
     }
 
     public boolean enQueue(int value) {
@@ -158,7 +158,8 @@ public class DesignCircularQueue {
     // }
 
     public static void main(String[] args) {
-        DesignCircularQueue queue = new DesignCircularQueue(3);
+        DesignCircularQueueArray queue = new DesignCircularQueueArray(3);
+        DesignCircularQueueArray queue = new DesignCircularQueueArray(3);
         assert queue.enQueue(1);
         assert queue.enQueue(2);
         assert queue.enQueue(3);

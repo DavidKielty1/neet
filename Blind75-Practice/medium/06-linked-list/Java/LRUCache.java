@@ -46,9 +46,6 @@
  * - Time: O(1) per get and put. Space: O(capacity).
  */
 
-import java.util.HashMap;
-import java.util.Map;
-
 public class LRUCache {
     public LRUCache(int capacity) {
     }
