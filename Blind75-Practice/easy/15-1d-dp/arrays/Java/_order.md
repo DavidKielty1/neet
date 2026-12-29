@@ -4,4 +4,3 @@ Tags: **(B75)** Blind 75 · **(N150)** added in NeetCode 150 · **(N250)** added
 
 - Classic 1-D DP
   ClimbingStairs (B75)
-  HouseRobber (B75)

@@ -127,8 +127,11 @@ public class HouseRobber {
 
         //
 
-        //
-
+        // 1 2 3 2 1 4
+        // curr  8
+        // prev1 5
+        // prev2 4
+ 
         //
 
         // Best at this house: max(skip it, rob it plus the best from two houses ago).
@@ -141,7 +144,6 @@ public class HouseRobber {
         //     prev1 = current;
         // }
         // return prev1;
-        return 0;
     }
 
     public static void main(String[] args) {

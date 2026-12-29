@@ -46,16 +46,32 @@
  * - Time: O(1) per get and put. Space: O(capacity).
  */
 
+import org.w3c.dom.Node;
+
 public class LRUCache {
     public LRUCache(int capacity) {
     }
 
     public int get(int key) {
-        
     }
 
     public void put(int key, int value) {
     }    
+
+    private void moveToFront(Node node) {
+    }
+
+    private void unlink(Node node) {
+    }
+
+    private void insertAfterHead(Node node) {
+    }
+
+
+
+
+
+
 
         //
         //
