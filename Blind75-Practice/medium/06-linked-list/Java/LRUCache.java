@@ -51,13 +51,12 @@ public class LRUCache {
     }
 
     public int get(int key) {
+        
     }
 
     public void put(int key, int value) {
-    }
+    }    
 
-        //
-        //
         //
         //
         //
@@ -185,3 +184,5 @@ public class LRUCache {
         System.out.println("All test cases passed!");
     }
 }
+
+
