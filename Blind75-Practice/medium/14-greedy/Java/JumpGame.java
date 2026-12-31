@@ -26,7 +26,18 @@
  */
 public class JumpGame {
     public boolean canJump(int[] nums) {
-        
+        int n = nums.length - 1;
+        int farthest = nums[0];
+        for (int i = 1; i < n; i++) {
+            if (i > farthest) {
+                return false;
+            }
+            farthest = Math.max(farthest, i + nums[i]);
+            if (farthest >= n) {
+                return true;
+            }
+        }
+        return farthest >= n;
     }
     //
     //
@@ -79,17 +90,18 @@ public class JumpGame {
     //
     //
 
-    // int farthest = 0;
-    // for (int i = 0; i < nums.length; i++) {
+    // int n = nums.length - 1;
+    // int farthest = nums[0];
+    // for (int i = 1; i < n; i++) {
     //     if (i > farthest) {
     //         return false;
     //     }
     //     farthest = Math.max(farthest, i + nums[i]);
-    //     if (farthest >= nums.length - 1) {
+    //     if (farthest >= n) {
     //         return true;
     //     }
     // }
-    // return true;
+    // return farthest >= n;
     
 
     public static void main(String[] args) {

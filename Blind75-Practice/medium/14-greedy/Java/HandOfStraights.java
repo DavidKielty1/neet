@@ -85,22 +85,18 @@ public class HandOfStraights {
     // if (hand.length % groupSize != 0) {
     //     return false;
     // }
-    // TreeMap<Integer, Integer> count = new TreeMap<>();
+    // TreeMap<Integer, Integer> counts = new TreeMap<>();
     // for (int card : hand) {
-    //     count.put(card, count.getOrDefault(card, 0) + 1);
+    //     counts.merge(card, 1, Integer::sum);
     // }
-    // while (!count.isEmpty()) {
-    //     int start = count.firstKey();
-    //     for (int card = start; card < start + groupSize; card++) {
-    //         Integer current = count.get(card);
-    //         if (current == null) {
+
+    // while (!counts.isEmpty()) {
+    //     int start = counts.firstKey();
+    //     for (int card = start; card < groupSize + start; card++) {
+    //         if (counts.get(card) == null) {
     //             return false;
     //         }
-    //         if (current == 1) {
-    //             count.remove(card);
-    //         } else {
-    //             count.put(card, current - 1);
-    //         }
+    //         counts.compute(card, (key, count) -> count == 1 ? null : count - 1);
     //     }
     // }
     // return true;

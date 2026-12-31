@@ -10,7 +10,7 @@
  * before the other ends.
  *
  * Example 1:
- * Input: intervals = [[0,30],[5,10],[15,20]]
+ * Input: intervals = [[0, 0],[0,30],[5,10],[15,20]]
  * Output: false
  *
  * Example 2:
@@ -25,6 +25,8 @@
 
 public class MeetingRooms {
     public boolean canAttendMeetings(int[][] intervals) {
+        
+    }
         //
 
         //

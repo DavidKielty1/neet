@@ -42,6 +42,7 @@ import java.util.Arrays;
 
 public class InsertInterval {
     public int[][] insert(int[][] intervals, int[] newInterval) {
+        
     } 
     //
     //

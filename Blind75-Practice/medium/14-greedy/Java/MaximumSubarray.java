@@ -82,13 +82,13 @@ public class MaximumSubarray {
     //
     //
 
-    // int current = nums[0];
-    // int best = nums[0];
-    // for (int i = 1; i < nums.length; i++) {
-    //     current = Math.max(nums[i], current + nums[i]);
-    //     best = Math.max(best, current);
+    // int current = 0;
+    // int largest = nums[0];
+    // for (int num : nums) {
+    //     current = Math.max(num + current, num);
+    //     largest = Math.max(largest, current);
     // }
-    // return best;
+    // return largest;
     
 
     public static void main(String[] args) {
